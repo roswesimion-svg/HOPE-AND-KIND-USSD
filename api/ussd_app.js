@@ -1,4 +1,4 @@
-// HOPE and KIND USSD - Vercel version (stateless, uses cumulative INPUT like 1*John)
+// 
 
 const { waitUntil } = require('@vercel/functions');
 const { saveContact, recordPending } = require('../lib/db');
