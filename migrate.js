@@ -1,6 +1,6 @@
-// Runs every .sql file in ./migrations (in name order) that has not been applied yet.
+// this Runs every .sql file in ./migrations 
 // Usage:  node migrate.js        (or: npm run migrate)
-// Connection: DATABASE_URL (or POSTGRES_URL), otherwise the standard PGHOST/PGUSER/PGPASSWORD/PGDATABASE/PGPORT vars.
+// Connection: DATABASE_URL (or POSTGRES_URL), 
 const fs = require('fs');
 const path = require('path');
 const { Client } = require('pg');
