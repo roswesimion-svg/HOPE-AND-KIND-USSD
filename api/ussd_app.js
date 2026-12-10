@@ -63,7 +63,7 @@ module.exports = async (req, res) => {
   const MSISDN = data.phoneNumber || data.MSISDN;
   const INPUT = data.text ?? data.INPUT ?? '';
 
-  // `text` is already only what was typed after your extension, e.g. "1*John"
+  
   const parts = String(INPUT).replace(/#/g, '').split('*').map((x) => x.trim()).filter(Boolean);
 
   let out;
