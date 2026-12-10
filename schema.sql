@@ -8,5 +8,3 @@ CREATE TABLE IF NOT EXISTS contacts (
   updated_at  TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
--- Your list:
--- SELECT phone, name FROM contacts;
