@@ -58,7 +58,7 @@ async function stkPush(msisdn, amount) {
 
 module.exports = async (req, res) => {
   res.setHeader('Content-Type', 'text/plain');
-  // Mobile Sasa POSTs form-encoded fields (Vercel parses them into req.body)
+  // Mobile Sasa POSTs form-encoded fields 
   const data = { ...(req.query || {}), ...(req.body || {}) };
   const MSISDN = data.phoneNumber || data.MSISDN;
   const INPUT = data.text ?? data.INPUT ?? '';
